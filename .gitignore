@@ -1,0 +1,23 @@
+# Secrets: keys and passwords must never reach GitHub
+.env
+.env.*
+!.env.example
+*.pem
+service-account*.json
+
+# Real messages from the travel agent stay on my laptop only
+data/private/
+
+# Files that tools create again by themselves
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+frontend/dist/
+
+# macOS and editor clutter
+.DS_Store
+.vscode/
